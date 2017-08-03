@@ -1,9 +1,9 @@
 # class `CoolValue`
 Used to add regex into [[CoolTags|cooltag]].
 
-`%s%`: [CoolTag.startchar](../CoolTag#startchar-string)
-`%e%`: [CoolTag.endchar](../CoolTag#endchar-string)
-`%p%`: [CoolTag.separator](../CoolTag#separator-string)
+`%s%`: [[CoolTag.startchar|cooltag#startchar-string]]  
+`%e%`: [[CoolTag.endchar|cooltag#endchar-string]]  
+`%p%`: [[CoolTag.separator|cooltag#separator-string]]  
 
 ## Variables
 
