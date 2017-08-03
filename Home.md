@@ -1,0 +1,21 @@
+Welcome to the CoolTag wiki!
+
+- CoolTag
+  - Functions
+    - .constructor
+    - .isCoolValue
+    - .escape
+    - .parse
+  - Variables
+    - .seperator
+    - .startchar
+    - .endchar
+    - .filterEscapes
+    - .functions
+- CoolValue
+  - Functions
+    - .constructor
+    - .value
+  - Variables
+    - .context
+  - List of Preset values
