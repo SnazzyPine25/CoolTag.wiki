@@ -65,7 +65,7 @@ Determines whether or not the object is a [[CoolValue|coolvalue]].
 ### `.redefine(...a)`: CoolTag
 See [new CoolTag()](#new-cooltagstartchar-endchar-separator-allowedcharacters-cooltag).
 
-### `.parse(str, functions, filterEscapes, chainable)`: String
+### `.parse(str, functions, filterEscapes, chainable)`: Object
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | str | String | String to parse tags |
@@ -73,4 +73,9 @@ See [new CoolTag()](#new-cooltagstartchar-endchar-separator-allowedcharacters-co
 | filterEscapes | Boolean | Overrides class variable *(Optional)* |
 | chainable | Boolean | Overrides class variable *(Optional)* |
 
-Escapes characters in the string.
+Parses the given text.
+#### Returns
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| string | String | The parsed string |
+| matches | Array<Array<String>> | Matches found when parsing |
