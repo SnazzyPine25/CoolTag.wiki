@@ -1,6 +1,6 @@
 Welcome to the CoolTag wiki!
 
-- [[module.exports|module##moduleexports]]
+- [[module.exports|module]]
   - [[module.exports()|module#moduleexportsa-cooltag]]
   - [[.tag|module#tag-cooltag]]
   - [[.value|module#value-coolvalue]]
