@@ -15,7 +15,7 @@ The character that defines the beginning of a tag.
 The character that defines the end of a tag.
 
 ### .`allowedCharacters`: String
-#### For internal use. See [[.setAllowedCharacters()|cooltag/setallowedcharactersallowedcharacters-cooltag]].
+#### For internal use. See [[.setAllowedCharacters()|setallowedcharactersallowedcharacters-cooltag]].
 The regex string that gets added onto the regex to define characters allowed in the tag.
 
 ### .`filterEscapes`: Boolean
@@ -60,7 +60,7 @@ Escapes characters in the string.
 Determines whether or not the object is a [[CoolValue|coolvalue]].
 
 ### `.redefine(...a)`: CoolTag
-See [[new CoolTag()|cooltag/new-cooltagstartchar-endchar-separator-allowedcharacters-cooltag]].
+See [[new CoolTag()|new-cooltagstartchar-endchar-separator-allowedcharacters-cooltag]].
 
 ### `.parse(str)`: String
 | Parameter | Type | Description |
