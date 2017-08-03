@@ -18,6 +18,9 @@ The character that defines the end of a tag.
 #### For internal use. See [.setAllowedCharacters()](#setallowedcharactersallowedcharacters-cooltag).
 The regex string that gets added onto the regex to define characters allowed in the tag.
 
+### .`chainable`: Boolean
+Adds certain regex to enable having tags in tags.
+
 ### .`filterEscapes`: Boolean
 Whether or not to filter `\` or of the resulting string.
 
@@ -62,11 +65,12 @@ Determines whether or not the object is a [[CoolValue|coolvalue]].
 ### `.redefine(...a)`: CoolTag
 See [new CoolTag()](#new-cooltagstartchar-endchar-separator-allowedcharacters-cooltag).
 
-### `.parse(str, functions, filterEscapes)`: String
+### `.parse(str, functions, filterEscapes, chainable)`: String
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | str | String | String to parse tags |
 | functions | Object<String, Function or String> | Functions to use when parsing, overrides class variable *(Optional)* |
 | filterEscapes | Boolean | Overrides class variable *(Optional)* |
+| chainable | Boolean | Overrides class variable *(Optional)* |
 
 Escapes characters in the string.
