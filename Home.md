@@ -1,17 +1,17 @@
 Welcome to the CoolTag wiki!
 
 - CoolTag
+  - Variables
+    - .separator
+    - .startchar
+    - .endchar
+    - .filterEscapes
+    - .functions
   - Functions
     - .constructor
     - .isCoolValue
     - .escape
     - .parse
-  - Variables
-    - .seperator
-    - .startchar
-    - .endchar
-    - .filterEscapes
-    - .functions
 - CoolValue
   - Functions
     - .constructor
