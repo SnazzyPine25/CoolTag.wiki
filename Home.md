@@ -1,21 +1,28 @@
 Welcome to the CoolTag wiki!
 
-- CoolTag
-  - Variables
-    - .separator
-    - .startchar
-    - .endchar
-    - .filterEscapes
-    - .functions
-  - Functions
-    - .constructor
-    - .isCoolValue
-    - .escape
-    - .parse
-- CoolValue
-  - Functions
-    - .constructor
-    - .value
-  - Variables
-    - .context
-  - List of Preset values
+- [[module.exports|module##moduleexports]]
+  - [[module.exports()|module#moduleexportsa-cooltag]]
+  - [[.tag|module#tag-cooltag]]
+  - [[.value|module#value-coolvalue]]
+  - [[List of Preset values|module#moduleexportsa-cooltag]]
+- [[CoolTag|cooltag]]
+  - [[Variables|cooltag#variables]]
+    - [[.separator|cooltag#separator-string]]
+    - [[.startchar|cooltag#startchar-string]]
+    - [[.endchar|cooltag#endchar-string]]
+    - [[.allowedCharacters|cooltag#allowedcharacters-string]]
+    - [[.filterEscapes|cooltag#filterescapes-boolean]]
+    - [[.filterEscapes|cooltag#functions-objectstring-function-or-string]]
+  - [[Functions|cooltag#functions]]
+    - [[new CoolTag|cooltag#new-cooltagstartchar-endchar-separator-allowedcharacters-cooltag]]
+    - [[.isCoolValue|cooltag#iscoolvaluecv-boolean]]
+    - [[.setAllowedCharacters|cooltag#setallowedcharactersallowedcharacters-cooltag]]
+    - [[.escape|cooltag#escapestr-string]]
+    - [[.redefine|cooltag#redefinea-cooltag]]
+    - [[.parse|cooltag#parsestr-functions-filterescapes-string]]
+- [[CoolValue|coolvalue]]
+  - [[Variables|coolvalue#variables]]
+    - [[.context|coolvalue#context-string]]
+  - [[Functions|coolvalue#functions]]
+    - [[new CoolValue|coolvalue#new-coolvaluecontext-coolvalue]]
+    - [[.value|coolvalue#valuect-string]]
