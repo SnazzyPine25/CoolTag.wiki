@@ -10,7 +10,7 @@ See [[new CoolTag()|cooltag#new-cooltagstartchar-endchar-separator-allowedcharac
 
 | Key | Regex | Description |
 |-----|-------|-------------|
-| .`ANY` | [^%s%%e%] | Selects all characters |
+| .`ANY` | `[^%s%%e%]` | Selects all characters |
 | .`ANY_NO_NEWLINES` | `[^%s%%e%\n]` | Selects all characters except newlines |
 | .`NEWLINE` | `\n` | Selects newlines |
 | .`WORDS` | `\w` | Selects any word characters |
