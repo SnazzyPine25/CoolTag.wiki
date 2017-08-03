@@ -33,7 +33,7 @@ The functions to call when a tag with the first argument being the key has been 
 | startchar | String | "{" |
 | endchar | String | "}" |
 | separator | String | ";" |
-| allowedCharacters | Array<String or [[CoolValue|coolvalue]]> or String or [[CoolValue|coolvalue]] | [[module.WORDS|coolvalue]] |
+| allowedCharacters | Array<String or [[CoolValue|coolvalue]]> or String or [[CoolValue|coolvalue]] | [[module.exports.WORDS|module#moduleexportsa-cooltag]] |
 
 The separating character to split up arguments in tags.
 
