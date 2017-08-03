@@ -21,7 +21,7 @@ The regex string that gets added onto the regex to define characters allowed in 
 ### .`filterEscapes`: Boolean
 Whether or not to filter `\` or of the resulting string.
 
-### .`functions`: Object
+### .`functions`: Object<String, Function or String>
 The functions to call when a tag with the first argument being the key has been found.
 
 ## Functions
@@ -62,9 +62,11 @@ Determines whether or not the object is a [[CoolValue|coolvalue]].
 ### `.redefine(...a)`: CoolTag
 See [new CoolTag()](#new-cooltagstartchar-endchar-separator-allowedcharacters-cooltag).
 
-### `.parse(str)`: String
+### `.parse(str, functions, filterEscapes)`: String
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | str | String | String to parse tags |
+| functions | Object<String, Function or String> | Functions to use when parsing, overrides class variable *(Optional)* |
+| filterEscapes | Boolean | Overrides class variable *(Optional)* |
 
 Escapes characters in the string.
