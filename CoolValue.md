@@ -12,7 +12,7 @@ The regex string to use.
 
 ## Functions
 
-### new CoolValue(*`context`): CoolValue
+### new CoolValue(*`context`*): CoolValue
 #### For internal use.
 | Parameter | Type |
 |-----------|------|
@@ -24,3 +24,5 @@ The regex string to use.
 | ct | [[CoolTags|cooltag]] | The [[CoolTag|cooltag]] to use in context of the function |
 
 Parses context string with the CoolTag.
+
+## List of Preset values
